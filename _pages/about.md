@@ -13,6 +13,6 @@ Hi! I am Benyamain Yacoob, a senior undergraduate student at University of Detro
 * Explainable AI (XAI): Making AI systems more transparent and understandable through rigorous mathematical frameworks.
 * Philosophy of AI: Exploring the ethical, epistemological, and ontological implications of artificial intelligence and its integration into society.
 
-My goal is serving the ultimate goal of advancing human knowledge and improving our understanding of the universe through AI, mathematics, and philosophy.
+My ultimate goal is advancing human knowledge and improving our understanding of the universe through AI, mathematics, and philosophy.
 
 > Freedom is the will to be responsible to ourselves. ~ Friedrich Nietzsche

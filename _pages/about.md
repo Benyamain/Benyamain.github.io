@@ -11,7 +11,7 @@ Hi! I am Benyamain Yacoob, a senior undergraduate student at University of Detro
 
 * Mathematics for AI: Developing new mathematical algorithms and theories that enhance the capabilities of AI.
 * Explainable AI (XAI): Making AI systems more transparent and understandable through rigorous mathematical frameworks.
-* Philosophy of AI: Exploring the ethical, epistemological, and ontological implications of artificial intelligence and its integration into society.
+* Philosophy of AI: Exploring the ethical, epistemological, and ontological implications of AI and its integration into society.
 
 My ultimate goal is advancing human knowledge and improving our understanding of the universe through AI, mathematics, and philosophy.
 

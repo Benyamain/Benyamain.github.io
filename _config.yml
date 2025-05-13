@@ -21,7 +21,7 @@ repository               : "Benyamain/Benyamain.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "headshot.jpeg"
+  avatar           : "headshot_plain.jpg"
   name             : "Ben"
   pronouns         : # example: "she/her"  
   bio              : "AI Research"

@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am Ben Yacoob, a postgraduate student from the University of Detroit Mercy. You can find my CV [here](https://benyamain.github.io/files/Benyamain_Yacoob_Resume.pdf). My research interests lie in the intersection of mathematics, artificial intelligence, and philosophical inquiry. More specifically, I find myself attracted to the potential of reinforcement learning, on the side of recursive improvement, using self-referential frameworks, utilizing mathematics to expand on this notion, and understand the ethical implications of it.
+Hi! I am Ben Yacoob, a postgraduate student at the University of Detroit Mercy. You can find my CV [here](https://benyamain.github.io/files/Benyamain_Yacoob_Resume.pdf). My research interests lie in the intersection of mathematics, artificial intelligence, and philosophical inquiry. More specifically, I find myself attracted to the potential of reinforcement learning, on the side of recursive improvement, using self-referential frameworks, utilizing mathematics to expand on this notion, and understand the ethical implications of it.
 
 * Mathematics for AI: Developing new mathematical algorithms and theories that enhance the capabilities of AI.
 * Explainable AI (XAI): Making AI systems more transparent and understandable through rigorous mathematical frameworks.

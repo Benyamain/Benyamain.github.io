@@ -10,7 +10,7 @@
 locale                   : "en-US"
 title                    : "Home"
 title_separator          : "-"
-name                     : &name "Ben Yacoob"
+name                     : &name "Benyamin Jacob"
 description              : &description "personal description"
 url                      : https://Benyamain.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -22,7 +22,7 @@ repository               : "Benyamain/Benyamain.github.io"
 author:
   # Biographic information
   avatar           : "headshot_plain.jpg"
-  name             : "Ben"
+  name             : "Benyamin"
   pronouns         : # example: "she/her"  
   bio              : "AI Research"
   location         : "Michigan"

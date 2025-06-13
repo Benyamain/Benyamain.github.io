@@ -7,14 +7,22 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am Benyamin Jacob, a postgraduate student at the University of Detroit Mercy. You can find my CV [here](https://benyamain.github.io/files/Benyamain_Yacoob_Resume.pdf). My research interests lie in the intersection of mathematics, artificial intelligence, and philosophical inquiry. More specifically, I find myself attracted to the potential of reinforcement learning, on the side of recursive improvement, using self-referential frameworks, utilizing mathematics to expand on this notion, and understand the ethical implications of it.
+Hi! I'm Benyamin Jacob, a postgraduate student at the University of Detroit Mercy. You can find my CV [here](https://benyamain.github.io/files/Benyamain_Yacoob_Resume.pdf).
 
-* Mathematics for AI: Developing new mathematical algorithms and theories that enhance the capabilities of AI.
-* Explainable AI (XAI): Making AI systems more transparent and understandable through rigorous mathematical frameworks.
-* Philosophy of AI: Exploring the ethical, epistemological, and ontological implications of AI and its integration into society.
+I'm a multidisciplinary researcher focused on the intersection of mathematics, artificial intelligence, and philosophical inquiry. I explore questions in algorithmic complexity, computational learning theory, and game theory, not as abstract curiosities but as tools for shaping how machines reason, decide, and adapt. My work is a continuous dialogue between mathematical insight and systems that move in the world.
 
-My ultimate goal is advancing human knowledge and improving our understanding of the universe through AI, mathematics, and philosophy.
+More specifically, I'm drawn to reinforcement learning as a paradigm for recursive improvement. I'm interested in how self-referential frameworks, grounded in formal mathematics, can push RL systems beyond performance metrics toward introspective behavior and ethical awareness. These themes converge in my interest in building interpretable, principled AI systems.
 
-When I do have the leisure, I like to explore different branches of mathematics (currently learning homotopy type theory), as well as philosophy (currently analytical philosophy). I like to also stargaze every so often. If you have any interest in dicussing any mathematics, AI, or philosophy topics/concepts, please reach out!
+### Research Themes
 
-> Freedom is the will to be responsible to ourselves. ~ Friedrich Nietzsche
+* **Mathematics for AI**: Developing formal models and structures that extend the reasoning capabilities of intelligent systems  
+* **Explainable AI (XAI)**: Making machine reasoning transparent through algorithmic clarity and mathematical precision  
+* **Philosophy of AI**: Exploring the ethical, epistemological, and ontological dimensions of building and deploying intelligence  
+
+My ultimate goal is to contribute to our collective understanding of intelligence, both artificial and human, by drawing from the precision of mathematics and the rigor of philosophical thought.
+
+In my leisure, I enjoy exploring different branches of mathematics (currently learning **homotopy type theory**) and philosophy (currently immersed in **analytical philosophy**). I also enjoy stargazing when the skies are clear.
+
+If you're interested in discussing anything related to math, AI, or philosophy, feel free to reach out.
+
+> *Freedom is the will to be responsible to ourselves.* ~ Friedrich Nietzsche

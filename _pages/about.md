@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I'm Benyamin Jacob, a postgraduate student at the University of Detroit Mercy. You can find my CV [here](https://benyamain.github.io/files/Benyamain_Yacoob_Resume.pdf).
+Hi! I'm Benyamin Jacob. You can find my CV [here](https://benyamain.github.io/files/Benyamain_Yacoob_Resume.pdf).
 
 I'm a multidisciplinary researcher focused on the intersection of mathematics, artificial intelligence, and philosophical inquiry. I explore questions in algorithmic complexity, computational learning theory, and game theory, not as abstract curiosities but as tools for shaping how machines reason, decide, and adapt. My work is a continuous dialogue between mathematical insight and systems that move in the world.
 

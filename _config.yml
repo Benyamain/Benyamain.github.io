@@ -23,7 +23,7 @@ author:
   # Biographic information
   avatar           : "headshot_bw.jpeg"
   name             : "Benyamin"
-  pronouns         : "he/him"
+  # pronouns         : "he/him"
   bio              : "AI/ML"
   location         : "Michigan"
   employer         : "University of Detroit Mercy"

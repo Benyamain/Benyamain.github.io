@@ -3,7 +3,7 @@
 # This config file is meant for settings that affect your entire site, values
 # which you are expected to set up once and rarely need to edit after that.
 # For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve -l -H localhost`. If you change this file, please restart the 
+# `jekyll serve -l -H localhost`. If you change this file, please restart the
 # server process.
 
 # Basic Site Settings
@@ -23,7 +23,7 @@ author:
   # Biographic information
   avatar           : "headshot_plain.jpg"
   name             : "Benyamin"
-  pronouns         : # example: "she/her"  
+  pronouns         : # example: "she/her"
   bio              : "AI Research"
   location         : "Michigan"
   employer         : "University of Detroit Mercy"
@@ -44,8 +44,8 @@ author:
   codepen          : # Username
   dribbble         : # Username
   github           : "Benyamain"
-  kaggle           : # Username  
-  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
+  kaggle           : # Username
+  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")
 
   # Social media
   bluesky          : # Username
@@ -286,6 +286,7 @@ timezone: America/Detroit # http://en.wikipedia.org/wiki/List_of_tz_database_tim
 
 # Remote Themes
 remote_theme: pages-themes/hacker@v0.2.0
+theme: jekyll-theme-hacker
 
 
 # Plugins

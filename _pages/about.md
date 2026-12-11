@@ -9,17 +9,15 @@ redirect_from:
 
 Hi! I'm Benyamin Jacob. You can find my CV [here](https://benyamain.github.io/files/Benyamain_Yacoob_Resume.pdf).
 
-I'm a multidisciplinary researcher focused on the intersection of mathematics, artificial intelligence, and philosophical inquiry. I explore questions in algorithmic complexity, computational learning theory, and game theory, not as abstract curiosities but as tools for shaping how machines reason, decide, and adapt. My work is a continuous dialogue between mathematical insight and systems that move in the world.
+A multidisciplinary engineer and researcher focused on the intersection of mathematics, artificial intelligence, and philosophical inquiry.
 
-More specifically, I'm drawn to reinforcement learning as a paradigm for recursive improvement. I'm interested in how self-referential frameworks, grounded in formal mathematics, can push RL systems beyond performance metrics toward introspective behavior and ethical awareness. These themes converge in my interest in building interpretable, principled AI systems.
+I explore questions in algorithmic complexity, computational learning theory, and game theory. I’ve built systems that reflect this synthesis, including indoor localization frameworks, convoy communication protocols, CUDA-accelerated machine learning pipelines, and multi-agent reinforcement learning environments.
 
-### Research Themes
+My work is a continuous dialogue between mathematical insight and systems that move in the world. More specifically, I find myself drawn to the potential of reinforcement learning as a paradigm for recursive improvement, grounded in self-referential frameworks and mathematical formalism. I’m particularly interested in how these systems can be used not only to achieve performance, but also to reflect on their own behavior and grapple with emerging ethical implications.
 
-* **Mathematics for AI**: Developing formal models and structures that extend the reasoning capabilities of intelligent systems  
-* **Explainable AI (XAI)**: Making machine reasoning transparent through algorithmic clarity and mathematical precision  
-* **Philosophy of AI**: Exploring the ethical, epistemological, and ontological dimensions of building and deploying intelligence  
+My background spans both theory and infrastructure. I’m drawn to problems that require mathematical clarity as well as low-level precision.
 
-My ultimate goal is to contribute to our collective understanding of intelligence, both artificial and human, by drawing from the precision of mathematics and the rigor of philosophical thought.
+> I care about making intelligence more transparent, more principled, and more aligned.
 
 In my leisure, I enjoy exploring different branches of mathematics (currently learning **homotopy type theory**) and philosophy (currently immersed in **analytical philosophy**). I also enjoy stargazing when the skies are clear.
 
